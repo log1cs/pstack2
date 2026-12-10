@@ -25,3 +25,11 @@ Explain how a piece of code, subsystem, architecture, math concept, or algorithm
 4. **Component map (for codebases)**: A short table mapping each part to its real file path and symbol so the reader can jump straight into the code.
 5. **Terms & caveats**: 1-line definitions for unavoidable terms, plus any real edge cases or parts you could not verify.
 6. **Where to go next**: Anticipate the 2–3 most likely follow-up questions a newcomer would hit next and point to the exact files, edge cases, or concepts to zoom into next.
+
+## Decompiled code (IDA / Ghidra / disassembly)
+
+When the user pastes disassembly or decompiled pseudocode (IDA, Ghidra, Binary Ninja, Rizin, etc.):
+
+1. **Clean and rename first.** Strip decompiler noise (redundant casts, ugly temporaries like `v1`/`a2`/`param_1`, tangled control flow) and rename functions, variables, and constants to meaningful names based on what the code provably does. Mark any uncertain inferences explicitly.
+2. **Offer a target-language rewrite when possible.** Ask if they want the cleaned logic rewritten in a language they are more comfortable reading (e.g., Python instead of ASM/C) and replicate the behavior faithfully when that language can express it.
+3. **Reject immediately if the target language cannot cover the semantics.** If the code depends on low-level mechanics the requested language hides or cannot faithfully model (raw pointer arithmetic, memory layout/padding, union type-punning, MMIO/`volatile`, inline ASM, C++ vtables/ownership, bit-exact overflow/UB), refuse the translation right away, state in one sentence what would be lost, and walk them through the cleaned C/C++ (or annotated ASM) directly.
