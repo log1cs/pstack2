@@ -37,6 +37,7 @@ Skills bundled on top of upstream `pstack`:
 | [`/i-am-cooked`](./skills/i-am-cooked/SKILL.md) | emergency prep in a hurry for interviews, oral defenses, or presentations — surfaces tough codebase-grounded questions, AI-slop weak spots, edge cases, and honest answers (or a live mock grill). |
 | [`/stop-overthinking`](./skills/stop-overthinking/SKILL.md) | session toggle to stop models from overthinking and burning tokens when context gets huge (e.g. fast coding models like DeepSeek-V4.1-Flash-1017 that write great code but start spiraling in long chats) — skips playbooks/subagents, caps exploration, makes the smallest working edit, and pins active constraints on every reply so rules don't drift. |
 | [`/narrow`](./skills/narrow/SKILL.md) | standalone bug-narrowing loop derived from `poteto-mode` — use when you want to circle suspect areas, binary-search the cause with evidence, and prove the root cause without entering full `poteto-mode` or applying a fix. |
+| [`/ui-audit`](./skills/ui-audit/SKILL.md) | audit or rate UI designs directly from code across any platform (Android/TV/Wear, iOS/macOS, Windows/Linux, Web) — flags skipped native toolkits, reinvented widgets, AI UI slop (gradients, liquid glass, emoji clutter), and platform-ergonomics bugs. |
 
 ## Install
 
