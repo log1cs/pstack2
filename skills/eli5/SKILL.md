@@ -10,7 +10,7 @@ Explain how a piece of code, subsystem, architecture, math concept, or algorithm
 
 ## Ground rules
 
-- **Step-by-step visual trace is the main thing.** Pick a small, concrete example (real input values, a 4–6 element array, small graph, or concrete request) and **visualize the state at every single step** (ASCII boxes, pointers, tables, or Mermaid) while explaining what changed and why. Do not skip intermediate steps with `...` before the pattern is obvious.
+- **Step-by-step visual trace is the main thing.** Pick a small, concrete example (real input values, a 4–6 element array, small graph, or concrete request) and **visualize the state at every single step** (ASCII boxes, pointers, tables, or Mermaid) while explaining what changed and why. When tracing code, pointers, or algorithms, prefer a **side-by-side layout** (`active code & argument/variable values | live memory or data-structure state`) so the reader sees which line caused each change; fall back to stacked snapshots only if it gets too wide. Do not skip intermediate steps with `...` before the pattern is obvious.
 - **Read the real code first (when a codebase is in scope).** Ground every step in the actual files, symbols, and data flows in the workspace. For pure math, algorithms, or concept topics with no repo, trace concrete worked examples directly.
 - **Do not invent stuff. Be honest.** Never fill gaps with plausible guesses or bend reality to fit an analogy. If a part is missing, dynamic, or unverified, say so explicitly.
 - **Write for a newcomer.** Assume zero prior context. Use plain English and define any unavoidable jargon in one short sentence the first time it appears.
