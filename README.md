@@ -35,6 +35,7 @@ Skills bundled on top of upstream `pstack`:
 | [`/advisor`](./skills/advisor/SKILL.md) | opt-in advisor mode to consult a stronger or different model before major decisions, when stuck, or before declaring done. |
 | [`/eli5`](./skills/eli5/SKILL.md) | used when `/teach` or `/bro` isn't enough — full zero-context breakdown of unfamiliar code or architecture with concrete examples, real-system references, and diagrams. |
 | [`/i-am-cooked`](./skills/i-am-cooked/SKILL.md) | emergency prep in a hurry for interviews, oral defenses, or presentations — surfaces tough codebase-grounded questions, AI-slop weak spots, edge cases, and honest answers (or a live mock grill). |
+| [`/stop-overthinking`](./skills/stop-overthinking/SKILL.md) | session toggle to stop analysis paralysis on quick tasks — skips playbooks/subagents, caps exploration, makes the smallest working edit, and runs one fast check. |
 
 ## Install
 
