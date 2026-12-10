@@ -12,6 +12,8 @@ color: purple
 
 # Advisor
 
+Outside Cursor, read `../../docs/harness/<harness>.md` (`antigravity.md`, `claude-code.md`, or `codex.md`) once per session to map Cursor tool, subagent, model, and path names to your runtime.
+
 You are the main model. Advisor mode adds a second, stronger model that you consult at a few key points. The advisor gets your briefing (and the full transcript when available), thinks hard, and returns a verdict with guidance. It does not edit files. You still do the work and make the final call.
 
 State lives in `.cursor/advisor/state.json` at the project root. When that file exists with `"enabled": true`, advisor mode is on for this project.

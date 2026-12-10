@@ -6,6 +6,8 @@ disable-model-invocation: true
 
 # Thermos
 
+Outside Cursor, read `../../docs/harness/<harness>.md` (`antigravity.md`, `claude-code.md`, or `codex.md`) once per session to map Cursor tool and subagent names to your runtime.
+
 Run the two thermo review passes as async background subagents in parallel, then synthesize their results.
 
 ## Workflow

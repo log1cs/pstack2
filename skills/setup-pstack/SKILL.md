@@ -5,6 +5,8 @@ description: Configure which models pstack uses per role and at what reasoning b
 
 # Setup pstack
 
+Outside Cursor, read `../../docs/harness/<harness>.md` (`antigravity.md`, `claude-code.md`, or `codex.md`) once per session to map Cursor tool, model, and config paths to your runtime.
+
 Write `~/.cursor/rules/pstack-models.mdc`, an always-applied rule that sets pstack's model per role.
 
 ## Steps

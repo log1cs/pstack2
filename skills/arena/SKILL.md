@@ -6,6 +6,8 @@ disable-model-invocation: true
 
 # Arena
 
+Outside Cursor, read `../../docs/harness/<harness>.md` (`antigravity.md`, `claude-code.md`, or `codex.md`) once per session to map Cursor tool, subagent, model, and path names to your runtime.
+
 Open a todolist with one entry per phase (Frame, Fan out, Cross-judge, Pick, Graft, Verify) before launching anything.
 
 ## Phase A: Frame

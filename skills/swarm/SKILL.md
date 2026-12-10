@@ -6,6 +6,8 @@ disable-model-invocation: true
 
 # Swarm
 
+Outside Cursor, read `../../docs/harness/<harness>.md` (`antigravity.md`, `claude-code.md`, or `codex.md`) once per session to map Cursor tool, subagent, model, and path names to your runtime.
+
 ## Start
 
 Open a todolist with one entry per phase before launching anything.
