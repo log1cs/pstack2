@@ -36,6 +36,7 @@ Skills bundled on top of upstream `pstack`:
 | [`/eli5`](./skills/eli5/SKILL.md) | used when `/teach` or `/bro` isn't enough — full zero-context breakdown of unfamiliar code or architecture with concrete examples, real-system references, and diagrams. |
 | [`/i-am-cooked`](./skills/i-am-cooked/SKILL.md) | emergency prep in a hurry for interviews, oral defenses, or presentations — surfaces tough codebase-grounded questions, AI-slop weak spots, edge cases, and honest answers (or a live mock grill). |
 | [`/stop-overthinking`](./skills/stop-overthinking/SKILL.md) | session toggle to stop models from overthinking and burning tokens when context gets huge (e.g. fast coding models like DeepSeek-V4.1-Flash-1017 that write great code but start spiraling in long chats) — skips playbooks/subagents, caps exploration, makes the smallest working edit, and pins active constraints on every reply so rules don't drift. |
+| [`/narrow`](./skills/narrow/SKILL.md) | standalone bug-narrowing loop derived from `poteto-mode` — use when you want to circle suspect areas, binary-search the cause with evidence, and prove the root cause without entering full `poteto-mode` or applying a fix. |
 
 ## Install
 
