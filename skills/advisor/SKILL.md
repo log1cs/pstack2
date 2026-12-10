@@ -8,6 +8,7 @@ description: >-
   stronger or different model. Never enable it on your own.
 icon: lightbulb
 color: purple
+disable-model-invocation: true
 ---
 
 # Advisor
