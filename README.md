@@ -33,6 +33,7 @@ Skills bundled on top of upstream `pstack`:
 | [`/thermo-nuclear-code-quality-review`](./skills/thermo-nuclear-code-quality-review/SKILL.md) | strict maintainability audit for abstraction quality, giant files, and condition growth. |
 | [`/cli-for-agents`](./skills/cli-for-agents/SKILL.md) | design or review CLIs so coding agents can run them reliably (non-interactive flags, layered `--help`, stdin/pipelines, idempotency). |
 | [`/advisor`](./skills/advisor/SKILL.md) | opt-in advisor mode to consult a stronger or different model before major decisions, when stuck, or before declaring done. |
+| [`/eli5`](./skills/eli5/SKILL.md) | used when `/teach` or `/bro` isn't enough — full zero-context breakdown of unfamiliar code or architecture with concrete examples, real-system references, and diagrams. |
 
 ## Install
 
