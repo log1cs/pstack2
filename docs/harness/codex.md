@@ -25,6 +25,7 @@ pstack skills use Cursor names. In Codex, read this file once per session, then 
 | `subagent_type: generalPurpose` | `spawn_agent` with `agent_type: "default"` when the schema exposes `agent_type` (omit if absent). |
 | `poteto-agent` | No built-in `poteto-agent` type. Dispatch `spawn_agent` with instructions to read `<pstack>/skills/poteto-mode/SKILL.md` in full first. |
 | `comment-sicko` | Dispatch `spawn_agent` with instructions to read `<pstack>/agents/comment-sicko.md` in full first. |
+| `thermo-nuclear-review-subagent`, `thermo-nuclear-code-quality-review-subagent` | Dispatch two `spawn_agent` calls with instructions to read the matching `<pstack>/skills/thermo-nuclear-*/SKILL.md` in full first. |
 | `readonly: true` | Use `agent_type: "explorer"` when available and instruct the agent not to edit files; verify `git status` afterward. |
 | `readonly: false` | `agent_type: "default"` (or omit if schema has no `agent_type`). |
 | `environment: "cloud"` | No built-in worktree flag. Create a worktree (`git worktree add -b <branch> <path> <base>`) and pass its absolute path in the brief. |

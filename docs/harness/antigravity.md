@@ -24,6 +24,7 @@ pstack skills use Cursor names. In Antigravity (`agy`), read this file once per 
 | `subagent_type: generalPurpose` | `TypeName: "self"` |
 | `poteto-agent` | `TypeName: "self"` (built-in `self`/`research` run at standard quota rate; do not define or pass custom plugin agent names). Pass the absolute path to `<pstack>/skills/poteto-mode/SKILL.md` in `Prompt` and tell the delegate to read it in full first. |
 | `comment-sicko` | `TypeName: "self"` with `Prompt` telling it to read `<pstack>/agents/comment-sicko.md` in full first. |
+| `thermo-nuclear-review-subagent`, `thermo-nuclear-code-quality-review-subagent` | `TypeName: "research"` (or `"self"` with no-edit instruction if shell/`gh` is needed) reading the matching `<pstack>/skills/thermo-nuclear-*/SKILL.md` in full first. |
 | `readonly: true` | `TypeName: "research"` when no shell, network, or MCP tools are needed; otherwise `TypeName: "self"` with an explicit "do not edit files" instruction in `Prompt`, and verify `git status` afterward. |
 | `readonly: false` | `TypeName: "self"` |
 | `environment: "cloud"` | `Workspace: "share"` (shared repo storage) or `Workspace: "branch"` (isolated clone), or a manual `git worktree add` path named in `Prompt`. |
