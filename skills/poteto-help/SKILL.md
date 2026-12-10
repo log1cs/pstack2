@@ -115,7 +115,7 @@ Close calls:
 
 Not in pstack:
 
-- `control-cli` and `control-ui` ship in the `cursor-team-kit` plugin. (`/deslop` is bundled in this plugin.)
+- `control-ui` ships in the `cursor-team-kit` plugin. (`/deslop` and `control-cli` are bundled in this plugin.)
 - `/loop` and `/create-skill` are Cursor built-ins.
 - pstack has no `/orchestrate` skill. If the slash menu shows `/orchestrate`, another plugin provides it.
 
