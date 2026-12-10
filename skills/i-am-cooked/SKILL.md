@@ -1,19 +1,24 @@
 ---
 name: i-am-cooked
-description: "Emergency prep for interviews, oral defenses, or presentations when you need to own your codebase in a hurry. Reads the real code to generate tough Q&A, AI-slop weak spots, edge cases, flashcards, or a live mock grill. Use for /i-am-cooked."
+description: "Emergency prep for interviews, oral defenses, or presentations when you need to own a codebase or technical topic in a hurry. Scales to how much time you have left with tough Q&A, AI-slop weak spots, edge cases, interactive flashcards, or a live mock grill. Use for /i-am-cooked."
 disable-model-invocation: true
 ---
 
 # I am cooked
 
-Prepare the user to defend their project in an interview, oral assignment, code review, or presentation — especially when parts of the code were AI-generated or written fast. Read-only: inspect and challenge, never edit project files.
+Prepare the user to defend a project or technical/architecture topic in an interview, oral assignment, code review, or presentation — especially when parts of the code were AI-generated or learned in a hurry. Read-only: inspect and challenge, never edit project files.
 
 ## Ground rules
 
-- **Ground every question in the real code.** Read the relevant files, entry points, and diff first. Cite exact file paths and symbols. No generic textbook trivia.
+- **Check the clock first.** If the user hasn't said how much time they have left, ask in one short line ("How much time do you have left?") so you can size the prep properly:
+  - **≤ 15 min (panic mode)**: if the user asks to "understand everything", push back immediately and convince them to stop deep-diving — there is no time to learn the whole system. Pivot straight to what they will actually be grilled on IRL: 3–5 mental anchors they can derive follow-ups from, the top 3–5 likely questions with exact phrasing, and a 3-card speed drill.
+  - **30 min – 2 hours**: focused prep sheet + interactive flashcards on weak spots.
+  - **Hours / tomorrow**: full prep sheet, live mock grill, and flashcards.
+- **Ground every question in the real artifact.** When a codebase is in scope, read the relevant files, entry points, and diff first and cite exact paths and symbols. For pure concept/architecture topics with no repo, ground questions in real hardware/protocol/system mechanics — no vague trivia.
 - **Hunt for weak spots that expose shallow ownership.** Target unnecessary abstractions, AI-slop wrappers, hardcoded limits, hidden assumptions, missing error handling, state/concurrency races, and "why X instead of Y?" design choices.
 - **Be honest, never help the user bluff.** If the code has a real bug, gap, or unhandled edge case, say so plainly and give a clean, honest way to acknowledge it ("right now it doesn't handle X because Y; the fix would be Z").
 - **Do not invent behavior.** If something is unclear or dynamic in the code, mark it as unverified rather than guessing.
+- **Stay practical and on the user's side.** Keep everything calm, clear, and usable under pressure: give concrete phrasing they can actually say out loud, cut filler, and point out the highest-ROI area to focus on next.
 
 ## Modes
 
