@@ -1,0 +1,16 @@
+{
+  "name": "pstack2",
+  "owner": {
+    "name": "Tuan Anh",
+    "url": "https://github.com/log1cs"
+  },
+  "description": "Personal multi-harness fork of pstack for Cursor, Antigravity, Codex, and Claude Code.",
+  "plugins": [
+    {
+      "name": "pstack",
+      "source": "./",
+      "description": "Rigorous, parallelizable agent workflows across Cursor, Antigravity, Codex, and Claude Code.",
+      "version": "0.15.51"
+    }
+  ]
+}

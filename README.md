@@ -1,5 +1,65 @@
 # pstack2
 
-A forked version of pstack configured to work with other MCP clients.
+A personal fork of [pstack](https://github.com/cursor/plugins/tree/main/pstack) adapted to work across MCPs.
 
-Nothing is really here. Original README is at [README-pstack.md](https://github.com/log1cs/pstack2/blob/pstack2/README-pstack.md)
+Original README is at [README-pstack.md](./README-pstack.md).
+
+## Multi-harness support
+
+pstack2 supports multiple harnesses. 
+
+| harness | manifest | adapter |
+|---|---|---|
+| Cursor | [`.cursor-plugin/plugin.json`](./.cursor-plugin/plugin.json) | native |
+| Antigravity | [`plugin.json`](./plugin.json) | [`docs/harness/antigravity.md`](./docs/harness/antigravity.md) |
+| Codex | [`plugin.json`](./plugin.json) | [`docs/harness/codex.md`](./docs/harness/codex.md) |
+| Claude Code | [`.claude-plugin/plugin.json`](./.claude-plugin/plugin.json) | [`docs/harness/claude-code.md`](./docs/harness/claude-code.md) |
+
+## Added skills
+
+Skills bundled on top of upstream `pstack`:
+
+| skill | use it when |
+|---|---|
+| [`/deslop`](./skills/deslop/SKILL.md) | strip AI-generated slop and clean up code style on the branch diff before committing, then rerun verification checks. |
+| [`/control-cli`](./skills/control-cli/SKILL.md) | build or adapt a local tmux/PTY harness to drive, inspect, and profile an interactive CLI or TUI. |
+| [`/control-ui`](./skills/control-ui/SKILL.md) | build or adapt a local browser/CDP harness to drive, screenshot, and profile a web, IDE, or Electron UI. |
+| [`/verify-this`](./skills/verify-this/SKILL.md) | prove or disprove a claim with baseline-vs-treatment local evidence (`VERIFIED`, `NOT VERIFIED`, or `INCONCLUSIVE`). |
+| [`/fix-merge-conflicts`](./skills/fix-merge-conflicts/SKILL.md) | resolve merge conflicts non-interactively, validate build and tests, and finish the resolution. |
+| [`/fix-ci`](./skills/fix-ci/SKILL.md) | find failing PR checks, inspect logs, and apply focused fixes until green. |
+| [`/make-pr-easy-to-review`](./skills/make-pr-easy-to-review/SKILL.md) | clean up commit history, sharpen the PR description, and add reviewer guidance without changing behavior. |
+| [`/thermos`](./skills/thermos/SKILL.md) | run both thermo-nuclear review subagents in parallel and synthesize their findings. |
+| [`/thermo-nuclear-review`](./skills/thermo-nuclear-review/SKILL.md) | deep security, correctness, breaking-change, and feature-gate audit of a branch diff. |
+| [`/thermo-nuclear-code-quality-review`](./skills/thermo-nuclear-code-quality-review/SKILL.md) | strict maintainability audit for abstraction quality, giant files, and condition growth. |
+| [`/cli-for-agents`](./skills/cli-for-agents/SKILL.md) | design or review CLIs so coding agents can run them reliably (non-interactive flags, layered `--help`, stdin/pipelines, idempotency). |
+| [`/advisor`](./skills/advisor/SKILL.md) | opt-in advisor mode to consult a stronger or different model before major decisions, when stuck, or before declaring done. |
+
+## Install
+
+### Claude Code
+
+```bash
+/plugin marketplace add log1cs/pstack2
+/plugin install pstack@pstack2
+```
+
+### Antigravity
+
+```bash
+agy plugin install https://github.com/log1cs/pstack2
+```
+
+### Codex
+
+```bash
+codex plugin marketplace add log1cs/pstack2
+```
+
+### Other clients
+
+```bash
+npx skills add log1cs/pstack2
+```
+
+> [!WARNING]
+> For other clients, stability/functionality might differ compared to the mentioned harnesses.
