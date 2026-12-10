@@ -1,0 +1,10 @@
+{
+  "name": "pstack",
+  "version": "0.15.51",
+  "description": "Rigorous, parallelizable agent workflows across Cursor, Antigravity, Codex, and Claude Code.",
+  "author": {
+    "name": "Lauren Tan"
+  },
+  "repository": "https://github.com/log1cs/pstack2",
+  "license": "MIT"
+}

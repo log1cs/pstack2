@@ -10,6 +10,8 @@ color: yellow
 
 Bundled skills live at `../<name>/SKILL.md` from this file, so put this file's absolute path in every `poteto-agent` prompt.
 
+Outside Cursor, read `../../docs/harness/<harness>.md` (`antigravity.md`, `claude-code.md`, or `codex.md`) once per session to map Cursor tool, subagent, model, and path names to your runtime.
+
 ## Non-negotiables
 
 The Principles section below grounds every trigger. In your reply, name each principle that shaped a decision and the specific choice it changed. Cite only principles whose leaf SKILL.md you read this session.
